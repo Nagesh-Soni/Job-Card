@@ -1,16 +1,104 @@
-# React + Vite
+💼 Job Listing Cards – React + Tailwind CSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Job Listing UI built using React and Tailwind CSS.
+This project displays multiple job cards in a responsive grid layout using reusable components and props.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🧩 Reusable JobCard component
 
-## React Compiler
+📦 Data-driven cards using map()
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎨 Styled with Tailwind CSS
 
-## Expanding the ESLint configuration
+📱 Fully responsive layout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🏢 Real company logos & job data
+
+⚡ Clean and beginner-friendly code structure
+
+🛠 Tech Stack
+
+React JS
+
+Tailwind CSS
+
+JavaScript (ES6+)
+
+Vite / CRA (depending on setup)
+
+📂 Project Structure
+src/
+│
+├── components/
+│   └── Jcard.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+📸 Preview
+
+Displays job cards in a grid with company logo, role, salary, location, tags, and apply button.
+
+🧠 How It Works
+
+Job data is stored in an array (cards)
+
+Cards are rendered using .map()
+
+Props are passed dynamically to the JobCard component
+
+Grid layout is controlled from the parent component
+
+🧪 Sample Job Data
+{
+  logo: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg",
+  company: "Microsoft",
+  time: "4 days ago",
+  title: "Full Stack Developer",
+  tags: ["React", "Node", "Azure"],
+  salary: "₹20 LPA",
+  location: "Hyderabad",
+}
+
+📦 Installation & Run
+
+Clone the repository
+
+git clone https://github.com/your-username/job-cards-react.git
+
+
+Install dependencies
+
+npm install
+
+
+Start development server
+
+npm run dev
+
+📱 Responsive Grid Used
+grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4
+
+🔮 Future Improvements
+
+❤️ Save / Unsave job feature
+
+🔍 Search & filter by tags
+
+🌙 Dark mode support
+
+📄 Pagination / Load more
+
+🧠 Backend integration
+
+👨‍💻 Author
+
+Nagesh Soni
+Frontend Developer | React & Tailwind Enthusiast
+
+⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+Happy coding 🚀
